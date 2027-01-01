@@ -14,7 +14,7 @@ const LOCK_LEAD_MINUTES = 5;
 
 // Weeks that use the "whole slate locks at the first kickoff" rule.
 // const SLATE_LOCK_WEEKS = new Set([17, 18]);
-const SLATE_LOCK_WEEKS = new Set([17, 18]);
+const SLATE_LOCK_WEEKS = new Set();
 
 // Per-game lock (weeks 1–16, and anywhere we only have one game's time).
 export function lockTimeFor(kickoffMs) {
